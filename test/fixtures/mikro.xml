@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Invented data in the SFJMIZ (1) v1-3 structure. Real filings are never committed: they carry signers' PESEL numbers. -->
+<JednostkaMikro xmlns="http://www.mf.gov.pl/schematy/SF/DefinicjeTypySprawozdaniaFinansowe/2025/01/01/JednostkaMikroWZlotych" xmlns:ns1="http://www.mf.gov.pl/schematy/SF/DefinicjeTypySprawozdaniaFinansowe/2018/07/09/DefinicjeTypySprawozdaniaFinansowe/" xmlns:ns2="http://www.mf.gov.pl/schematy/SF/DefinicjeTypySprawozdaniaFinansowe/2025/01/01/JednostkaMikroStruktury">
+  <Naglowek>
+    <ns1:OkresOd>2025-01-01</ns1:OkresOd>
+    <ns1:OkresDo>2025-12-31</ns1:OkresDo>
+    <ns1:DataSporzadzenia>2026-03-15</ns1:DataSporzadzenia>
+    <ns2:KodSprawozdania kodSystemowy="SFJMIZ (1)" wersjaSchemy="1-3">SprFinJednostkaMikroWZlotych</ns2:KodSprawozdania>
+    <ns2:WariantSprawozdania>1</ns2:WariantSprawozdania>
+  </Naglowek>
+  <InformacjeOgolneJednostkaMikro>
+    <P_1>
+      <P_1A>
+        <ns1:NazwaFirmy>PRZYKŁADOWA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ</ns1:NazwaFirmy>
+        <ns1:Siedziba>
+          <ns1:Wojewodztwo>Mazowieckie</ns1:Wojewodztwo>
+          <ns1:Powiat>Warszawa</ns1:Powiat>
+          <ns1:Gmina>Warszawa</ns1:Gmina>
+          <ns1:Miejscowosc>Warszawa</ns1:Miejscowosc>
+        </ns1:Siedziba>
+      </P_1A>
+      <P_1B>
+        <ns1:Adres>
+          <ns1:KodKraju>PL</ns1:KodKraju>
+          <ns1:Wojewodztwo>Mazowieckie</ns1:Wojewodztwo>
+          <ns1:Powiat>Warszawa</ns1:Powiat>
+          <ns1:Gmina>Warszawa</ns1:Gmina>
+          <ns1:Ulica>Przykładowa</ns1:Ulica>
+          <ns1:NrDomu>1</ns1:NrDomu>
+          <ns1:Miejscowosc>Warszawa</ns1:Miejscowosc>
+          <ns1:KodPocztowy>00-001</ns1:KodPocztowy>
+          <ns1:Poczta>Warszawa</ns1:Poczta>
+        </ns1:Adres>
+      </P_1B>
+      <P_1C>1111111111</P_1C>
+      <P_1D>0000000000</P_1D>
+    </P_1>
+    <P_3>
+      <ns1:DataOd>2025-01-01</ns1:DataOd>
+      <ns1:DataDo>2025-12-31</ns1:DataDo>
+    </P_3>
+    <P_4>Spółka sporządziła sprawozdanie finansowe w postaci określonej w zał. nr 4 do ustawy o rachunkowości.</P_4>
+    <P_5>
+      <P_5A>true</P_5A>
+      <P_5B>true</P_5B>
+    </P_5>
+    <P_6>
+      <P_6A>Aktywa i pasywa wycenia się według cen nabycia.</P_6A>
+      <P_6B>Wynik finansowy ustala się w wariancie porównawczym.</P_6B>
+      <P_6C>Sprawozdanie sporządzono zgodnie z ustawą o rachunkowości.</P_6C>
+    </P_6>
+  </InformacjeOgolneJednostkaMikro>
+  <BilansJednostkaMikro>
+    <ns2:Aktywa>
+      <ns1:KwotaA>1500.5</ns1:KwotaA>
+      <ns1:KwotaB>1000</ns1:KwotaB>
+      <ns2:Aktywa_A>
+        <ns1:KwotaA>0</ns1:KwotaA>
+        <ns1:KwotaB>0</ns1:KwotaB>
+      </ns2:Aktywa_A>
+      <ns2:Aktywa_B>
+        <ns1:KwotaA>1500.5</ns1:KwotaA>
+        <ns1:KwotaB>1000</ns1:KwotaB>
+        <ns2:Aktywa_B_1>
+          <ns1:KwotaA>500.5</ns1:KwotaA>
+          <ns1:KwotaB>0</ns1:KwotaB>
+        </ns2:Aktywa_B_1>
+        <ns1:PozycjaUszczegolawiajaca>
+          <ns1:NazwaPozycji>środki na rachunku bankowym</ns1:NazwaPozycji>
+          <ns1:KwotyPozycji>
+            <ns1:KwotaA>1000</ns1:KwotaA>
+            <ns1:KwotaB>1000</ns1:KwotaB>
+          </ns1:KwotyPozycji>
+        </ns1:PozycjaUszczegolawiajaca>
+      </ns2:Aktywa_B>
+    </ns2:Aktywa>
+    <ns2:Pasywa>
+      <ns1:KwotaA>1500.5</ns1:KwotaA>
+      <ns1:KwotaB>1000</ns1:KwotaB>
+      <ns2:Pasywa_A>
+        <ns1:KwotaA>1500.5</ns1:KwotaA>
+        <ns1:KwotaB>1000</ns1:KwotaB>
+      </ns2:Pasywa_A>
+    </ns2:Pasywa>
+  </BilansJednostkaMikro>
+  <RZiSJednostkaMikro>
+    <ns2:A>
+      <ns1:KwotaA>12000</ns1:KwotaA>
+      <ns1:KwotaB>9000</ns1:KwotaB>
+    </ns2:A>
+    <ns2:B>
+      <ns1:KwotaA>11499.5</ns1:KwotaA>
+      <ns1:KwotaB>9000</ns1:KwotaB>
+      <ns2:B_I>
+        <ns1:KwotaA>0</ns1:KwotaA>
+        <ns1:KwotaB>0</ns1:KwotaB>
+      </ns2:B_I>
+    </ns2:B>
+    <ns2:F>
+      <ns1:KwotaA>500.5</ns1:KwotaA>
+      <ns1:KwotaB>-10</ns1:KwotaB>
+    </ns2:F>
+  </RZiSJednostkaMikro>
+  <InformacjeUzupelniajaceDoBilansuJednostkaMikro>
+    <InformacjeUzupelniajaceDoBilansu>
+      <ns1:Opis>Informacje uzupełniające do bilansu</ns1:Opis>
+      <ns1:Plik>
+        <ns1:Nazwa>informacje.txt</ns1:Nazwa>
+        <ns1:Zawartosc>SW5mb3JtYWNqZQ==</ns1:Zawartosc>
+      </ns1:Plik>
+    </InformacjeUzupelniajaceDoBilansu>
+  </InformacjeUzupelniajaceDoBilansuJednostkaMikro>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <Object>
+      <PESEL>00000000000</PESEL>
+      <Nazwisko>Kowalski</Nazwisko>
+    </Object>
+  </Signature>
+</JednostkaMikro>

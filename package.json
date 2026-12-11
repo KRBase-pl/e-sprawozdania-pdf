@@ -1,0 +1,55 @@
+{
+	"name": "@krbase/e-sprawozdania-pdf",
+	"version": "0.1.0",
+	"description": "Parse Polish e-sprawozdanie finansowe XML (Ministry of Finance structures) and render it as a readable PDF",
+	"license": "MIT",
+	"publishConfig": {
+		"access": "public"
+	},
+	"homepage": "https://krbase.pl",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/KRBase-pl/e-sprawozdania-pdf.git"
+	},
+	"keywords": [
+		"e-sprawozdanie",
+		"sprawozdanie finansowe",
+		"e-sprawozdania finansowe",
+		"xml",
+		"pdf",
+		"KRS",
+		"bilans"
+	],
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		},
+		"./parse": {
+			"types": "./dist/parse.d.ts",
+			"default": "./dist/parse.js"
+		}
+	},
+	"files": [
+		"dist",
+		"LICENSE"
+	],
+	"scripts": {
+		"labels": "bun scripts/gen-labels.ts",
+		"check": "tsc --noEmit",
+		"build": "bun scripts/build.ts",
+		"test": "bun test",
+		"samples": "bun scripts/render-samples.ts",
+		"prepublishOnly": "bun run check && bun test && bun run build"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.4.5",
+		"@types/pdfmake": "^0.3.5",
+		"fast-xml-parser": "^5.12.1",
+		"pdfmake": "0.3.11",
+		"typescript": "^7.0.2"
+	}
+}
