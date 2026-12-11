@@ -1,5 +1,7 @@
 # @krbase/e-sprawozdania-pdf
 
+[![npm](https://img.shields.io/npm/v/@krbase/e-sprawozdania-pdf)](https://www.npmjs.com/package/@krbase/e-sprawozdania-pdf)
+
 Reads a Polish **e-sprawozdanie finansowe** (the XML structures of the Ministry of Finance) and turns it into a
 readable PDF, or into plain data you can draw yourself. Made by [KRBase](https://krbase.pl).
 
